@@ -1,6 +1,6 @@
 # SaaS Billing System
 
-A web application for managing SaaS subscriptions, recurring payments, plan upgrades, invoice generation, and revenue analytics.
+A web application for managing SaaS subscriptions, recurring payments, plan upgrades, invoice generation, and revenue analytics...
 
 ## Tech Stack
 
